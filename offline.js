@@ -1,5 +1,5 @@
 ﻿{
-	"version": 1761745614,
+	"version": 1764692865,
 	"fileList": [
 		"data.js",
 		"c2runtime.js",
@@ -47,6 +47,7 @@
 		"images/telavitoria-sheet0.png",
 		"images/spritevida-sheet0.png",
 		"images/spritemoeda-sheet0.png",
+		"images/spritemoeda-sheet1.png",
 		"images/moedahud-sheet0.png",
 		"images/moedahud-sheet1.png",
 		"images/spriteplaca1-sheet0.png",
@@ -56,6 +57,11 @@
 		"images/spriteitemaleatorio-sheet1.png",
 		"images/spriteitemaleatorio-sheet2.png",
 		"images/spriteitemaleatoriohud-sheet0.png",
+		"images/fundotutorial-sheet0.png",
+		"images/spritebanner-sheet0.png",
+		"images/spritefantasma-sheet0.png",
+		"images/spritetenis-sheet0.png",
+		"images/colisaogotutorial-sheet0.png",
 		"media/03 - definitely our town.ogg",
 		"media/21 - final battle - for love.ogg",
 		"media/09 - battle 2.ogg",
